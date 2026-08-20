@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "title": "Learn Python",
+        "priority": "High",
+        "status": "Completed"
+    },
+    {
+        "id": 2,
+        "title": "Practice OOPs",
+        "priority": "Medium",
+        "status": "Pending"
+    },
+    {
+        "id": 3,
+        "title": "Learn Flask",
+        "priority": "High",
+        "status": "Completed"
+    }
+]
